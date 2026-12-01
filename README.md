@@ -6,7 +6,7 @@ Independent research write-ups. Each one takes a problem I worked on outside a f
 
 ---
 
-### [Bowling: A Mathematical and Computational Formalization](Bowling Feel Algorithm.pdf)
+### [Bowling - A Mathematical and Computational Formalization](Bowling_Feel_Algorithm.pdf)
 An algorithm, stated in mathematical language, for making precise, targeted changes to a bowling form. It came out of my independent research and coaching in bowling, and it is written so that it assumes no prior knowledge of the sport.
 
 ### [Construction of a Scheduling System](Scheduling_System.pdf)
